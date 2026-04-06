@@ -1,0 +1,126 @@
+:root {
+  /* Colors from DESIGN.md */
+  --primary: #001629;
+  --primary-container: #002b49;
+  --on-primary: #ffffff;
+  --secondary: #5a5f66;
+  --secondary-container: #e1e2e4;
+  --on-secondary-container: #171c22;
+  --tertiary: #e5c279;
+  --tertiary-fixed: #ffdf9d;
+  --on-tertiary-fixed: #251a00;
+  
+  --surface: #f8f9fa;
+  --surface-container-low: #f3f4f5;
+  --surface-container-lowest: #ffffff;
+  --surface-container-highest: #e1e2e4;
+  
+  --outline-variant: rgba(195, 199, 206, 0.15); /* Ghost Border */
+  --on-surface: #191c1e;
+  --on-surface-variant: #40484e;
+  
+  /* Fonts */
+  --font-display: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  /* Transitions */
+  --transition-slow: all 0.5s ease-in-out;
+  --transition-med: all 0.3s ease-in-out;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--surface);
+  color: var(--on-surface);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .display-text {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Typography Scale */
+.display-lg { font-size: 3.5rem; }
+.display-md { font-size: 2.25rem; }
+.headline-lg { font-size: 2rem; }
+.headline-md { font-size: 1.5rem; }
+.title-lg { font-size: 1.375rem; }
+.title-md { font-size: 1.125rem; }
+.body-lg { font-size: 1.125rem; line-height: 1.6; }
+.body-md { font-size: 1rem; }
+.label-md { font-size: 0.75rem; color: var(--on-surface-variant); }
+
+/* Shadow */
+.shadow-ambient {
+  box-shadow: 0 12px 32px rgba(0, 22, 41, 0.06);
+}
+
+/* Layout Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-padding {
+  padding: 6rem 0;
+}
+
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2.5rem;
+}
+
+/* Artifact Plate (XL Rounded container) */
+.artifact-plate {
+  border-radius: 1.5rem;
+  overflow: hidden;
+  background: var(--surface-container-lowest);
+  transition: var(--transition-med);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: var(--font-body);
+  font-weight: 500;
+  transition: var(--transition-med);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--on-primary);
+  padding: 0.75rem 2rem;
+  border-radius: 100px;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 12px 32px rgba(0, 22, 41, 0.06);
+}
+
+.btn-tertiary {
+  background: var(--tertiary-fixed);
+  color: var(--on-tertiary-fixed);
+  padding: 0.5rem 1.5rem;
+  border-radius: 100px;
+}
+
+/* No-Line Rule: Boundaries defined through background shifts */
+.bg-low { background-color: var(--surface-container-low); }
+.bg-lowest { background-color: var(--surface-container-lowest); }
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

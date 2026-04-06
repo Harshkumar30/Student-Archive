@@ -1,0 +1,42 @@
+export const initialStudents = [
+  {
+    id: '1',
+    name: 'Harsh Kumar',
+    department: 'Software Engineer',
+    year: 'Senior',
+    gpa: '7.5',
+    bio: 'Specializing in Arificial Intelligence and Machine Learning for Business Applications.',
+    achievements: ['Placed 1st in Smart India Hackathon', 'Dean\'s List for 6 Consecutive Semesters'],
+    profileUrl: '/photos/harsh.jpg',
+  },
+  {
+    id: '2',
+    name: 'Julian Blackwood',
+    department: 'Classical History',
+    year: 'Junior',
+    gpa: '8.95',
+    bio: 'An avid researcher of Hellenistic culture and ancient trade routes.',
+    achievements: ['Historical Society Fellowship', 'Archival Excellence Award 2026'],
+    profileUrl: '/photos/julian.png',
+  },
+  {
+    id: '3',
+    name: 'Saffron Thorne',
+    department: 'Fine Arts',
+    year: 'Sophomore',
+    gpa: '7.70',
+    bio: 'Exploring the intersection of digital media and traditional oil painting techniques.',
+    achievements: ['Solo Exhibition at The Gallery 88', 'Young Artists Grant 2025'],
+    profileUrl: '/photos/saffron.png',
+  },
+  {
+    id: '4',
+    name: 'Arthur Sterling',
+    department: 'Literature',
+    year: 'Senior',
+    gpa: '9.88',
+    bio: 'Focused on 19th-century gothic literature and its contemporary echoes.',
+    achievements: ['Poetry Slams Champion', 'Editor-in-Chief of Campus Chronicle'],
+    profileUrl: '/photos/arthur.png',
+  }
+];
